@@ -66,8 +66,11 @@ Route::middleware(['auth', 'verified'])->group(function () {
 
     // Endpoint REST API Publik (di luar middleware auth)
     Route::get('/rest/products', [\App\Http\Controllers\Api\PosApiController::class, 'products']);
+
     Route::get('/rest/categories', [\App\Http\Controllers\Api\PosApiController::class, 'categories']);
-    
+
+    Route::get('/rest/transactions', [\App\Http\Controllers\Api\PosApiController::class, 'transactions']);
+
 require __DIR__.'/auth.php';
 
 
