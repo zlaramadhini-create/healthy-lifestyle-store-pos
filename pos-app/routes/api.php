@@ -9,5 +9,5 @@ Route::get('/user', function (Request $request) {
 })->middleware('auth:sanctum');
 
 // Route REST API untuk Aplikasi Mobile (APK)
-Route::get('/products', [PosApiController::class, 'products']);
-Route::get('/categories', [PosApiController::class, 'categories']);
+Route::get('/v1/products', [PosApiController::class, 'products']);
+Route::get('/v1/categories', [PosApiController::class, 'categories']);
