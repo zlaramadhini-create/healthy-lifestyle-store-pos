@@ -72,7 +72,3 @@ Route::middleware(['auth', 'verified'])->group(function () {
     Route::get('/rest/transactions', [\App\Http\Controllers\Api\PosApiController::class, 'transactions']);
 
 require __DIR__.'/auth.php';
-
-
-
-require __DIR__.'/auth.php';
